@@ -1,5 +1,3 @@
-## How Jekyll Woks?
-
 The following is a complete but concise outline of exactly how Jekyll works.
 
 Be aware that core concepts are introduced in rapid succession without code examples.
